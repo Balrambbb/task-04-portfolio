@@ -1,0 +1,163 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    color:#222;
+}
+
+/* NAVBAR */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:15px 60px;
+    background:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+header .logo{
+    color:#33a0ff;
+}
+
+header nav a{
+    color:white;
+    margin-left:25px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+header nav a:hover{
+    color:#33a0ff;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:linear-gradient(120deg,#000,#222);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:0 20px;
+}
+
+.hero-text h1{
+    font-size:45px;
+    color:white;
+}
+
+.hero-text span{
+    color:#33a0ff;
+}
+
+.hero-text h3{
+    color:#ddd;
+    margin:10px 0;
+}
+
+.hero-text p{
+    color:#bbb;
+    max-width:600px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:#33a0ff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+section{
+    padding:90px 60px;
+    text-align:center;
+}
+
+section h2{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+/* ABOUT */
+#about p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.7;
+}
+
+/* DARK SECTION */
+.dark{
+    background:#111;
+    color:white;
+}
+
+/* SKILLS */
+.skill-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+    max-width:900px;
+    margin:auto;
+}
+
+.skill-box div{
+    background:#33a0ff;
+    color:white;
+    padding:15px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* PROJECTS */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#33a0ff;
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    header{
+        padding:15px 30px;
+    }
+    section{
+        padding:70px 25px;
+    }
+}
